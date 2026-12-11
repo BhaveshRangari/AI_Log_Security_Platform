@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-Driven Security Log Analytics Platform</title>
+<link rel="stylesheet" href="/gui/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="title">AI-Driven Security Log Analytics Platform</div>
+  <nav id="nav" aria-label="Main">
+    <a href="#/overview" data-r="overview">Overview</a>
+    <a href="#/investigate" data-r="investigate">Investigate</a>
+    <a href="#/validation" data-r="validation">Validation</a>
+    <a href="#/about" data-r="about">About</a>
+  </nav>
+  <div class="tools">
+    <label class="key" title="Evaluation only: shows which employees are known insiders"><input type="checkbox" id="reveal"> Show answer key</label>
+    <span id="engine" class="engine">checking&hellip;</span>
+    <button id="theme" type="button" hidden>Theme</button>
+  </div>
+</header>
+<main id="view" aria-live="polite"></main>
+<datalist id="emp-list"></datalist>
+<div id="toast" class="toast" role="status"></div>
+<script src="/gui/app.js"></script>
+</body>
+</html>

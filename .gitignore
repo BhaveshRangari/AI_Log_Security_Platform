@@ -1,0 +1,16 @@
+venv_llm/
+__pycache__/
+*.pyc
+r4.2/
+models/
+data/
+reports/
+tools/
+*.zip
+*.jsonl
+python
+*_old.*
+module2_ingest/
+module3_files/
+module4_improve_files/
+teacher_002_to_011/

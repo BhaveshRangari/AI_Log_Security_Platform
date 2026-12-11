@@ -1,0 +1,201 @@
+user,employee_name,role,department,team
+AAL0706,April Alika Levy,ProductionLineWorker,3 - Assembly,4 - AssemblyDept
+AAV0450,Aspen Amber Vinson,ProductionLineWorker,3 - Assembly,2 - AssemblyDept
+ABN0239,Amaya Britanni Newton,SoftwareEngineer,2 - SoftwareManagement,1 - Software
+AIB0948,Ariel Ina Barrett,ProductionLineWorker,3 - Assembly,6 - AssemblyDept
+AIM0627,Adam Ishmael Mcdaniel,Salesman,2 - Sales,3 - RegionalSales
+AJD0074,Alden Jesse Day,AdministrativeAssistant,3 - Engineering,
+AJF0370,Arthur John Floyd,ITAdmin,6 - Security,3 - ElectronicSecurity
+AJL0462,Akeem Jerry Lopez,ProductionLineWorker,3 - Assembly,2 - AssemblyDept
+AKH0758,Adam Kendall Harrell,Technician,3 - FieldService,4 - RegionalFieldService
+ALD0529,Alma Leila Duncan,Technician,3 - FieldService,2 - RegionalFieldService
+AMH0794,Ali Murphy Hurley,Physicist,1 - Research,5 - Lab
+AMV0036,Aquila Mark Vega,SecurityGuard,6 - Security,1 - BuildingSecurity
+AOK0844,Armand Odysseus Key,ProductionLineWorker,3 - Assembly,5 - AssemblyDept
+AQD0820,Akeem Quamar Davenport,SoftwareEngineer,2 - SoftwareManagement,5 - Software
+ARB0834,Amelia Rhoda Burgess,ProductionLineWorker,3 - Assembly,5 - AssemblyDept
+ARB0881,Abel Reese Boone,Technician,3 - FieldService,5 - RegionalFieldService
+ARD0509,Abdul Ralph Deleon,Technician,3 - FieldService,2 - RegionalFieldService
+ASD0577,Aquila Stewart Dejesus,ProductionLineWorker,3 - Assembly,3 - AssemblyDept
+ASG0692,Anastasia Sage Griffith,ComputerScientist,2 - SoftwareManagement,4 - Software
+ASS0517,Alfreda Sierra Savage,Technician,3 - FieldService,2 - RegionalFieldService
+ASV0946,Alice Sierra Valenzuela,ProductionLineWorker,3 - Assembly,6 - AssemblyDept
+ATE0869,Aquila Tanner Ellison,Salesman,2 - Sales,5 - RegionalSales
+AWM0764,Akeem William Mayer,Technician,3 - FieldService,4 - RegionalFieldService
+BAJ0654,Brock Aladdin Joyce,Technician,3 - FieldService,3 - RegionalFieldService
+BAL0044,Byron Armand Livingston,ITAdmin,6 - Security,2 - ElectronicSecurity
+BDI0533,Bruno Donovan Ingram,Technician,3 - FieldService,2 - RegionalFieldService
+BEC0505,Bruce Eden Clemons,Salesman,2 - Sales,2 - RegionalSales
+BJW0619,Blaine Jelani Weeks,Salesman,2 - Sales,3 - RegionalSales
+BLB0114,Brent Laith Beck,MechanicalEngineer,3 - Engineering,5 - TestAndEvalualtion
+BLL0929,Bethany Lydia Lyons,ComputerScientist,2 - SoftwareManagement,6 - Software
+BRM0995,Brianna Rebecca Mcintyre,IndustrialEngineer,1 - IndustrialEngineering,
+BYP0070,Bertha Yetta Parrish,SoftwareEngineer,2 - SoftwareManagement,1 - Software
+CAA0612,Chelsea Aspen Allen,Salesman,2 - Sales,3 - RegionalSales
+CAB0614,Cora Aurora Buckner,Salesman,2 - Sales,3 - RegionalSales
+CAM0102,Chandler Ashton Madden,ComputerScientist,3 - Engineering,4 - SystemsEngineering
+CEL0561,Calvin Edan Love,ComputerProgrammer,2 - SoftwareManagement,3 - Software
+CHG0146,Cedric Herrod Gilliam,Manager,1 - Accounting,
+CIM0271,Colt Ishmael Mccall,ComputerScientist,3 - Engineering,4 - SystemsEngineering
+CJK0200,Cora Jane Kinney,PurchasingClerk,2 - Pricing,
+CMW0783,Castor Mark Wolf,Technician,3 - FieldService,4 - RegionalFieldService
+CPG0322,Connor Phelan Guerra,Salesman,2 - Sales,1 - RegionalSales
+CSL0949,Cameron Shay Lester,ProductionLineWorker,3 - Assembly,6 - AssemblyDept
+CSP0197,Callum Scott Parrish,PurchasingClerk,1 - Purchasing,
+CTA0020,Curran Tarik Ayala,HumanResourceSpecialist,1 - Personnel,
+CTW0500,Chanda Tamekah William,Salesman,2 - Sales,2 - RegionalSales
+CWB0065,Chadwick Wayne Bond,ComputerScientist,2 - SoftwareManagement,
+CYA0506,Cecilia Yuri Ashley,Technician,3 - FieldService,2 - RegionalFieldService
+DFR0218,Daria Felicia Rowland,ITAdmin,6 - Security,2 - ElectronicSecurity
+DGW0752,Dennis Gray Wilson,Salesman,2 - Sales,4 - RegionalSales
+DID0650,Denise Ifeoma Doyle,Technician,3 - FieldService,3 - RegionalFieldService
+DLF0377,Dean Lester Figueroa,Mathematician,1 - Research,2 - Lab
+DLS0383,Diana Lillian Solis,Scientist,1 - Research,2 - Lab
+DMM0623,Doris Mona Michael,Salesman,2 - Sales,3 - RegionalSales
+DPS0262,Delilah Pearl Schneider,ElectricalEngineer,3 - Engineering,2 - ElectricalEngineering
+DTT0076,Dylan Tiger Terry,ChiefEngineer,3 - Engineering,2 - ElectricalEngineering
+DVM0265,Deborah Victoria Mcclure,MaterialsEngineer,3 - Engineering,3 - MaterialsEngineering
+ECF0828,Erasmus Cameron Franco,ProductionLineWorker,3 - Assembly,5 - AssemblyDept
+EMB0531,Edan Marsden Briggs,Technician,3 - FieldService,2 - RegionalFieldService
+ESJ0670,Eaton Samuel Jennings,Scientist,1 - Research,4 - Lab
+ETR0177,Emerson Tyrone Rojas,AdministrativeAssistant,3 - FieldService,
+EWH0191,Eugenia Whilemina Harrington,Manager,2 - Pricing,
+FAW0032,Frances Alisa Wiggins,Manager,6 - Security,2 - ElectronicSecurity
+FDE0117,Fritz Dale Ellison,Manager,2 - ManufacturingEngineering,
+FHO0630,Frances Hermione Owens,Salesman,2 - Sales,3 - RegionalSales
+FHS0837,Fallon Harriet Shelton,ProductionLineWorker,3 - Assembly,5 - AssemblyDept
+FOB0756,Ferris Omar Barry,Technician,3 - FieldService,4 - RegionalFieldService
+FRL0511,Ferdinand Rashad Lee,Technician,3 - FieldService,2 - RegionalFieldService
+FXF0957,Felicia Xantha Farley,ProductionLineWorker,3 - Assembly,6 - AssemblyDept
+GAF0570,Gwendolyn Amaya Ferrell,SoftwareEngineer,2 - SoftwareManagement,3 - Software
+GCG0951,Grant Camden Gay,ProductionLineWorker,3 - Assembly,6 - AssemblyDept
+GCL0016,Gil Calvin Lindsay,AdministrativeAssistant,1 - Personnel,
+GDF0704,Galena Deborah Francis,ProductionLineWorker,3 - Assembly,4 - AssemblyDept
+GHH0288,Genevieve Hyacinth Head,ProductionLineWorker,3 - Assembly,1 - AssemblyDept
+GQF0659,Gisela Quintessa Fischer,Technician,3 - FieldService,3 - RegionalFieldService
+GRC0145,Gay Ria Cantu,AdministrativeAssistant,,
+HAH0248,Hector Abraham Hayes,MechanicalEngineer,3 - Engineering,1 - MechanicalEngineering
+HAV0121,Hu Akeem Vincent,IndustrialEngineer,1 - IndustrialEngineering,
+HCL0651,Heather Cynthia Leonard,Technician,3 - FieldService,3 - RegionalFieldService
+HCS0003,Halla Cathleen Simmons,VicePresident,,
+HCV0478,Harper Clark Vazquez,Salesman,2 - Sales,2 - RegionalSales
+HDJ0446,Hope Dawn Jensen,ProductionLineWorker,3 - Assembly,2 - AssemblyDept
+HFB0347,Heather Fredericka Baird,Technician,3 - FieldService,1 - RegionalFieldService
+HKR0628,Halee Keiko Rhodes,Salesman,2 - Sales,3 - RegionalSales
+HPM0986,Hasad Paki Mcfadden,InstructionalCoordinator,3 - Training,
+HTF0641,Hilel Tobias Flynn,Technician,3 - FieldService,3 - RegionalFieldService
+HWW0436,Hayes William Wheeler,TestEngineer,3 - Engineering,7 - TestAndEvalualtion
+HWY0038,Howard Wing Yang,ITAdmin,6 - Security,2 - ElectronicSecurity
+IHK0841,Ivor Herrod Kaufman,ProductionLineWorker,3 - Assembly,5 - AssemblyDept
+IJR0825,Ivor Jelani Robbins,ProductionLineWorker,3 - Assembly,5 - AssemblyDept
+IKP0472,Ivana Kaitlin Parsons,ProductionLineWorker,3 - Assembly,2 - AssemblyDept
+ILJ0526,Idola Lana Jarvis,Technician,3 - FieldService,2 - RegionalFieldService
+ILR0304,Ivory Leandra Rogers,ProductionLineWorker,3 - Assembly,1 - AssemblyDept
+IRM0931,Ignatius Reese Morton,ComputerProgrammer,2 - SoftwareManagement,6 - Software
+JCR0770,Jared Cameron Rosa,Technician,3 - FieldService,4 - RegionalFieldService
+JCW0858,Jeanette Cally Whitfield,Salesman,2 - Sales,5 - RegionalSales
+JFC0757,Jolene Frances Carey,Technician,3 - FieldService,4 - RegionalFieldService
+JJB0127,Jin Jonathan Buckley,MechanicalEngineer,2 - ManufacturingEngineering,
+JKF0465,Jerry Kennan Fischer,ProductionLineWorker,3 - Assembly,2 - AssemblyDept
+JNA0559,Justine Nola Adkins,SoftwareEngineer,2 - SoftwareManagement,3 - Software
+JNJ0556,Jaden Nicole Johnston,ComputerScientist,2 - SoftwareManagement,3 - Software
+JPW0741,Josiah Preston Wall,Salesman,2 - Sales,4 - RegionalSales
+JRF0835,Jessica Rachel Freeman,ProductionLineWorker,3 - Assembly,5 - AssemblyDept
+JRS0362,Jackson Rafael Sutton,ITAdmin,6 - Security,3 - ElectronicSecurity
+JSA0775,Julian Samson Allen,Technician,3 - FieldService,4 - RegionalFieldService
+KBC0054,Kyla Blythe Carter,Scientist,1 - Research,
+KBL0260,Kermit Beau Leach,ElectricalEngineer,3 - Engineering,2 - ElectricalEngineering
+KBP0008,Kirby Bo Pollard,VicePresident,,
+KDS0349,Kim Dara Sullivan,LabManager,1 - Research,2 - Lab
+KDT0346,Kibo Dolan Turner,Technician,3 - FieldService,1 - RegionalFieldService
+KJM0887,Kibo Josiah Murray,Technician,3 - FieldService,5 - RegionalFieldService
+KJP0371,Kyla Jocelyn Porter,ITAdmin,6 - Security,3 - ElectronicSecurity
+KJS0618,Kay Janna Snider,Salesman,2 - Sales,3 - RegionalSales
+KLM0639,Katelyn Lani Murray,Technician,3 - FieldService,3 - RegionalFieldService
+KQC0708,Kevyn Quin Charles,ProductionLineWorker,3 - Assembly,4 - AssemblyDept
+KQS0415,Kane Quinlan Stevenson,SystemsEngineer,3 - Engineering,6 - SystemsEngineering
+KRL0062,Keaton Ronan Leonard,AdministrativeAssistant,2 - SoftwareManagement,
+KRM0541,Kimberley Roary Maldonado,Scientist,1 - Research,3 - Lab
+KSP0357,Kennedy Shad Parker,ITAdmin,6 - Security,3 - ElectronicSecurity
+KVS0425,Kirestin Vanna Sykes,SystemsEngineer,3 - Engineering,6 - SystemsEngineering
+LAM0911,Lillith Adena Matthews,LabManager,1 - Research,6 - Lab
+LAP0338,Lynn Adena Pratt,Technician,3 - FieldService,1 - RegionalFieldService
+LBH0942,Lyle Brady Hayes,SoftwareEngineer,2 - SoftwareManagement,6 - Software
+LEM0605,Leo Elmo Monroe,Salesman,2 - Sales,3 - RegionalSales
+LHB0967,Leo Hasad Byrd,ProductionLineWorker,3 - Assembly,6 - AssemblyDept
+LHN0151,Lacota Helen Nash,Accountant,1 - Accounting,
+LQP0508,Lester Quamar Pearson,Technician,3 - FieldService,2 - RegionalFieldService
+LUR0896,Leonard Uriel Ramos,Technician,3 - FieldService,5 - RegionalFieldService
+MAD0753,Mallory Alexis Daniel,Salesman,2 - Sales,4 - RegionalSales
+MAH0864,Malik Adrian Hebert,Salesman,2 - Sales,5 - RegionalSales
+MBJ0312,Meghan Brianna Jensen,Salesman,2 - Sales,1 - RegionalSales
+MCJ0324,Melodie Chantale Joyce,Salesman,2 - Sales,1 - RegionalSales
+MCS0035,Mallory Carol Spence,SecurityGuard,6 - Security,1 - BuildingSecurity
+MFV0897,Meredith Florence Valdez,Technician,3 - FieldService,5 - RegionalFieldService
+MGS0974,Mari Gretchen Shaw,HumanResourceSpecialist,1 - Personnel,
+MIC0726,Martin Ivan Cooper,Salesman,2 - Sales,4 - RegionalSales
+MIL0255,Mercedes Ina Landry,ElectricalEngineer,3 - Engineering,2 - ElectricalEngineering
+MIM0712,Mariko Ivana Mckee,ProductionLineWorker,3 - Assembly,4 - AssemblyDept
+MLM0950,Madison Lydia Morrison,ProductionLineWorker,3 - Assembly,6 - AssemblyDept
+MSG0839,Malcolm Sebastian Garrison,ProductionLineWorker,3 - Assembly,5 - AssemblyDept
+MSH0040,Megan Simone Hess,ITAdmin,6 - Security,2 - ElectronicSecurity
+NAB0903,Noah Andrew Beck,Technician,3 - FieldService,5 - RegionalFieldService
+NGC0058,Nadine Gay Cross,Mathematician,1 - Research,1 - Lab
+NGO0690,Nigel Gareth Ochoa,SoftwareEngineer,2 - SoftwareManagement,4 - Software
+NLO0131,Nevada Leilani Ortega,ProductionLineWorker,3 - Assembly,1 - AssemblyDept
+NMC0486,Nicole Macey Craig,Salesman,2 - Sales,2 - RegionalSales
+NNS0059,Noah Nathan Shaffer,Scientist,1 - Research,1 - Lab
+NOB0181,Nevada Odette Bass,Technician,3 - FieldService,1 - RegionalFieldService
+NRF0137,Noel Reagan Foster,ProductionLineWorker,3 - Assembly,1 - AssemblyDept
+NSS0876,Natalie Sheila Santiago,Salesman,2 - Sales,5 - RegionalSales
+OJK0233,Octavius Judah Kirby,Physicist,1 - Research,1 - Lab
+OQH0183,Olivia Quynn Hardy,Technician,3 - FieldService,1 - RegionalFieldService
+OSH0655,Olympia Shafira Harrison,Technician,3 - FieldService,3 - RegionalFieldService
+PGC0066,Prescott Giacomo Conley,AdministrativeAssistant,2 - SoftwareManagement,1 - Software
+PGO0433,Pearl Georgia Owen,TestEngineer,3 - Engineering,7 - TestAndEvalualtion
+PLH0715,Penelope Lysandra Hayes,ProductionLineWorker,3 - Assembly,4 - AssemblyDept
+PLH0862,Prescott Laith Harding,Salesman,2 - Sales,5 - RegionalSales
+POB0343,Preston Odysseus Bryan,Technician,3 - FieldService,1 - RegionalFieldService
+PRM0740,Price Rashad Mullen,Salesman,2 - Sales,4 - RegionalSales
+PTH0830,Peter Tad Hartman,ProductionLineWorker,3 - Assembly,5 - AssemblyDept
+QCH0110,Quinn Coby Hays,Technician,3 - Engineering,5 - TestAndEvalualtion
+RAM0447,Ramona Alma Moses,ProductionLineWorker,3 - Assembly,2 - AssemblyDept
+RBB0485,Raphael Benjamin Bryan,Salesman,2 - Sales,2 - RegionalSales
+RDT0424,Rosalyn Daphne Tillman,SystemsEngineer,3 - Engineering,6 - SystemsEngineering
+RGH0728,Raymond Gray Hyde,Salesman,2 - Sales,4 - RegionalSales
+RHP0484,Randall Hashim Palmer,Salesman,2 - Sales,2 - RegionalSales
+RLB0719,Risa Laura Bolton,ProductionLineWorker,3 - Assembly,4 - AssemblyDept
+RNP0211,Rowan Neve Parks,SecurityGuard,6 - Security,1 - BuildingSecurity
+RRP0568,Rhonda Rhona Parsons,ComputerScientist,2 - SoftwareManagement,3 - Software
+RYB0718,Ruth Yael Burris,ProductionLineWorker,3 - Assembly,4 - AssemblyDept
+SAB0781,Serina Ariana Butler,Technician,3 - FieldService,4 - RegionalFieldService
+SBN0495,Sonya Beatrice Nichols,Salesman,2 - Sales,2 - RegionalSales
+SIJ0661,Sarah Imelda Juarez,LabManager,1 - Research,4 - Lab
+SJW0451,Sharon Jemima Whitehead,ProductionLineWorker,3 - Assembly,2 - AssemblyDept
+SVL0803,Stephanie Victoria Lyons,Mathematician,1 - Research,5 - Lab
+SVL0940,September Vielka Livingston,SoftwareEngineer,2 - SoftwareManagement,6 - Software
+TCD0009,Tasha Casey Dalton,AdministrativeAssistant,,
+TEB0251,Theodore Eagan Bass,MechanicalEngineer,3 - Engineering,1 - MechanicalEngineering
+TEM0977,Tara Echo Myers,HumanResourceSpecialist,1 - Personnel,
+TJB0302,Teegan Jillian Burris,ProductionLineWorker,3 - Assembly,1 - AssemblyDept
+TLH0648,Tarik Linus Hubbard,Technician,3 - FieldService,3 - RegionalFieldService
+TLM0797,Tobias Lucas Morin,Mathematician,1 - Research,5 - Lab
+TSM0927,Tana Sonya Moody,Scientist,1 - Research,6 - Lab
+UBF0645,Ursa Britanney Frederick,Technician,3 - FieldService,3 - RegionalFieldService
+UFK0208,Ulric Ferdinand Knapp,SecurityGuard,6 - Security,1 - BuildingSecurity
+USH0199,Upton Sebastian Holt,Statistician,2 - Pricing,
+VAA0087,Vincent Avram Aguirre,ElectricalEngineer,3 - Engineering,2 - ElectricalEngineering
+VCC0396,Vincent Craig Cunningham,SoftwareEngineer,2 - SoftwareManagement,2 - Software
+VFM0814,Vernon Finn Mcgee,ComputerProgrammer,2 - SoftwareManagement,5 - Software
+VLB0647,Valentine Lucian Benjamin,Technician,3 - FieldService,3 - RegionalFieldService
+VTT0385,Vladimir Thomas Todd,Scientist,1 - Research,2 - Lab
+WBC0315,William Beau Callahan,Salesman,2 - Sales,1 - RegionalSales
+WGR0833,William Graham Rowe,ProductionLineWorker,3 - Assembly,5 - AssemblyDept
+WIQ0567,Willow Iliana Quinn,ComputerProgrammer,2 - SoftwareManagement,3 - Software
+WTF0387,William Trevor Fuentes,Mathematician,1 - Research,2 - Lab
+XHG0902,Xenos Hayden Gallegos,Technician,3 - FieldService,5 - RegionalFieldService
+YEV0793,Yardley Ezra Vang,Scientist,1 - Research,5 - Lab
+ZJE0857,Zenaida Justine England,Salesman,2 - Sales,5 - RegionalSales
+ZJS0269,Zorita Jaime Spears,HardwareEngineer,3 - Engineering,4 - SystemsEngineering
+ZKS0899,Zenia Kiona Stevenson,Technician,3 - FieldService,5 - RegionalFieldService
+ZSK0258,Zachery Samson Kerr,ElectricalEngineer,3 - Engineering,2 - ElectricalEngineering
